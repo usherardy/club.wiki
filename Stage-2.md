@@ -50,5 +50,7 @@
     </tr>
 </table>
 
+<h1> Business Use case </h1>
+<img src ="https://github.com/usherardy/club/blob/master/Business%20use%20case%20diagram.jpg" alt="BUS"/>
 </body>
 </html>
