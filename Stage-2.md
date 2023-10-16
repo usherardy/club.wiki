@@ -1,8 +1,6 @@
 <!DOCTYPE html>
 <html>
-<head>
-    <title>Feedback System Glossary</title>
-</head>
+
 <body>
 
 <h1>Feedback System Glossary</h1>
