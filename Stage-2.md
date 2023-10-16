@@ -3,7 +3,6 @@
 
 <body>
 
-<h1>Feedback System Glossary</h1>
 
 <img src ="https://github.com/usherardy/club/blob/master/context_diagram.png" alt="contecxt"/>
 <hr>
