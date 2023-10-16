@@ -5,6 +5,7 @@
 
 <h1>Feedback System Glossary</h1>
 
+<img src ="https://github.com/usherardy/club/blob/master/context_diagram.png" alt="contecxt"/>
 <ol>
     <li>
         <strong>Feedback System:</strong> The core system that allows users to provide feedback anonymously and organizations or recipients to receive and manage that feedback.
