@@ -52,6 +52,7 @@
 
 <h1> Business Use case </h1>
 <img src ="https://github.com/usherardy/club/blob/master/Business%20use%20case%20diagram.jpg" alt="BUS"/>
-<img src ="https://github.com/usherardy/club/blob/master/Entity%20relationship.png" alt="ER"/>
+<h1> ER Diagram</h1>
+<img src ="https://github.com/usherardy/club/blob/master/Entity%20relationship.jpg" alt="ER"/>
 </body>
 </html>
