@@ -48,14 +48,6 @@
         <td>Adults with technical or managerial background</td>
         <td>Access to system management features, reporting tools, and security settings.</td>
     </tr>
-    <tr>
-        <td>Accessibility Users</td>
-        <td>Accessibility Users</td>
-        <td>Varied</td>
-        <td>Varies based on background and interests</td>
-        <td>Wide age range</td>
-        <td>Accessibility features such as screen readers, voice commands, and keyboard shortcuts to make the system usable for users with disabilities.</td>
-    </tr>
 </table>
 
 </body>
