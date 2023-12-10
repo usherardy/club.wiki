@@ -1,9 +1,5 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>User Stories</title>
-</head>
-<body>
+
+
 <h1>User Stories</h1>
 <hr>
 <h2>User Story 1</h2>
