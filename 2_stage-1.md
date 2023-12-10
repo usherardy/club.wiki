@@ -88,10 +88,12 @@ Given that feedback receiver has available feedback, when feedback receiver view
 <h1> Artom</h1>
 <p>
 # User Story 1: Anonymous Feedback Submission As a student, I want to submit anonymous feedback about a specific teacher's performance.
+
 Acceptance Criteria:
 •	Users should be able to select the teacher they want to provide feedback on.
 •	The system should allow users to write and submit anonymous comments.
 # User Story 2: Feedback Viewing As a teacher, I want to view aggregated feedback from students to understand their perceptions.
+
 Acceptance Criteria:
 •	Teachers should have access to a dashboard displaying summarized feedback.
 •	Feedback should be presented in a way that maintains the anonymity of students.
