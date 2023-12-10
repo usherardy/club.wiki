@@ -11,8 +11,6 @@
 <li>The form includes fields for entering a unique username and a password.</li>
 <li>Upon successful registration, I receive a confirmation message and can log in with the provided credentials.</li>
 </ul>
-<h4>Wireframe</h4>
-<p>A simple registration form with fields for username and password.</p>
 <hr>
 <h2>User Story 2</h2>
 <h3>Title: Group Creation by Managers</h3>
@@ -23,8 +21,6 @@
 <li>The manager can add and remove members from a group.</li>
 <li>Messages within the group are encrypted and maintain anonymity.</li>
 </ul>
-<h4>Wireframe</h4>
-<p>A manager's dashboard with options to create a new group, add members, and view/manage existing groups.</p>
 <hr>
 <h2>User Story 3</h2>
 <h3>Title: Anonymous Feedback Surveys</h3>
@@ -36,8 +32,6 @@
 <li>Employees can respond anonymously to the survey.</li>
 <li>Survey results are accessible only to the manager.</li>
 </ul>
-<h4>Wireframe</h4>
-<p>A survey creation interface within the manager's dashboard with fields for adding questions.</p>
 <hr>
 <h2>User Story 4</h2>
 <h3>Title: Two-Factor Authentication (2FA)</h3>
@@ -48,8 +42,7 @@
 <li>When 2FA is enabled, users must provide a verification code sent to their registered email or mobile device during login.</li>
 <li>Users should be able to disable 2FA if needed.</li>
 </ul>
-<h4>Wireframe</h4>
-<p>A section in the account settings with an option to enable or disable Two-Factor Authentication.</p>
+
 <hr>
 <h2>User Story 5</h2>
 <h3>Title: User Profile Customization</h3>
@@ -60,5 +53,3 @@
 <li>The profile includes fields for users to add and update personal information such as name, job title, and contact details.</li>
 <li>Changes to the user profile are reflected throughout the platform.</li>
 </ul>
-<h4>Wireframe</h4>
-<p>An updated user profile page with sections for uploading a profile picture and editing personal information.</p>
