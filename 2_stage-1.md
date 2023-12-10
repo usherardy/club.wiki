@@ -16,7 +16,9 @@
 <h3>Title: Group Creation by Managers</h3>
 <p>As a company manager, I want to create groups and manage their members so that I can facilitate anonymous communication within my team.</p>
 <h4>Acceptance Criteria</h4>
-<ul>
+
+
+
 <li>In the manager's dashboard, there should be an option to create a new group.</li>
 <li>The manager can add and remove members from a group.</li>
 <li>Messages within the group are encrypted and maintain anonymity.</li>
@@ -53,3 +55,32 @@
 <li>The profile includes fields for users to add and update personal information such as name, job title, and contact details.</li>
 <li>Changes to the user profile are reflected throughout the platform.</li>
 </ul>
+
+
+
+
+<h1> Alex<h1>
+<p><h2>1</h2>
+As a feedback provider I want to be able to edit feedback which I gave, so that I can corrcect my mistakes and improve feedback bit by bit.
+Given that feedback provider has submitted feedback, when feedback provider presses "edit" button feedback text becomes editable, then edited feedback is saved and displayed instead of old feedback.
+
+<h2>2</h2>
+As a feedback reciever I want all feedback to be marked as positive/neutral/negative so I could know it without reading specific feedback itself.
+Given that feedback provider wants to submit a feedback, when feedback provider presses "submit" button, then feedback provider is given 3 oprions to mark feedback as: positive, neutral or negative and has to choose 1 of those options for feedback to be submited.
+
+<h2>3</h2>.
+As a feedback provider I want to be able to completely delete feedback which I gave, so that if I was incorrect I could remove my mistake.
+Given that feedback provider has submitted feedback, when feedback provider presses "delete" button, then that feedback is removed.
+
+<h2>4</h2>.
+As a feedback reciever I want to be able to sort incoming feedback, so that I can view feedback more systematically.
+Given that feedback reciever has available feedback, when feedback reciever presses "sort by neutral" button, then available feedback is displayed sorted by selected atribute.
+Given that feedback reciever has available feedback, when feedback reciever presses "sort by negative" button, then available feedback is displayed sorted by selected atribute.
+Given that feedback reciever has available feedback, when feedback reciever presses "sort by positive" button, then available feedback is displayed sorted by selected atribute.
+Given that feedback reciever has available feedback, when feedback reciever presses "sort by gender" button, then available feedback is displayed sorted by selected atribute.
+Given that feedback reciever has available feedback, when feedback reciever presses "sort by age" button, then available feedback is displayed sorted by selected attribute.
+
+<h2>5</h2>.
+As a feedback provider I want to see if my feedback was received and taken into account so I could know if I need to repeat myself in future feedbacks.
+Given that feedback receiver has available feedback, when feedback receiver views feedback and presses "recieved and taken into account" button, then feedback is marked as "recieved and taken into account".
+Given that feedback receiver has available feedback, when feedback receiver views feedback and presses "received and declined" button, then feedback is marked as "received and declined". <p>
