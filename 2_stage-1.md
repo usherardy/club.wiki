@@ -83,10 +83,9 @@ Given that feedback reciever has available feedback, when feedback reciever pres
 <h2>5</h2>.
 As a feedback provider I want to see if my feedback was received and taken into account so I could know if I need to repeat myself in future feedbacks.
 Given that feedback receiver has available feedback, when feedback receiver views feedback and presses "recieved and taken into account" button, then feedback is marked as "recieved and taken into account".
-Given that feedback receiver has available feedback, when feedback receiver views feedback and presses "received and declined" button, then feedback is marked as "received and declined". <p>
+Given that feedback receiver has available feedback, when feedback receiver views feedback and presses "received and declined" button, then feedback is marked as "received and declined". </p>
 
-<H1> Artom</h1>
-
+<h1> Artom</h1>
 <p>
 # User Story 1: Anonymous Feedback Submission As a student, I want to submit anonymous feedback about a specific teacher's performance.
 Acceptance Criteria:
