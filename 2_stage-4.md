@@ -1,1 +1,1 @@
-![](https://github.com/usherardy/club)
+![](https://github.com/usherardy/club/blob/master/activity.png)
