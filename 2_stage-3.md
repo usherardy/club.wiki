@@ -7,3 +7,5 @@
 
 [dcx_illa](https://github.com/usherardy/club/blob/master/ITfuc21_FSE_UCS_Illia_Karaman.docx)
 [dcx_illa_us](https://github.com/usherardy/club/blob/master/ITfuc21_FSE_US_Illia_Karaman.docx)
+
+[dcx_artom](https://github.com/usherardy/club/blob/master/Functional_nonFunctional_requirement_Artom.docx)
