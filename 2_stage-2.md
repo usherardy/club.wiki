@@ -1,1 +1,6 @@
-Foe Home work 2
+
+1
+![](https://github.com/usherardy/club/blob/master/sendmsgactivity.png)
+![](https://github.com/usherardy/club/blob/master/Creategroup.png)
+
+2.
