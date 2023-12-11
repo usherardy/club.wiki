@@ -115,4 +115,52 @@ Acceptance Criteria:
 •	Teachers should receive email notifications when new feedback is submitted for their profile.
 •	Notifications should not reveal the identity of the students providing feedback.
 </p>
+
 <h1> Illia</h1>
+<p>
+# User Story 1: Feedback Sorting
+As a teacher, I want to sort and view feedback based on different criteria, so I can easily identify the most relevant or popular feedback.
+
+Acceptance Criteria:
+
+1.	The system should provide sorting options such as “Most Voted”, “Newest”, “Timed”.
+2.	It should be possible to apply multiple sorting options simultaneously.
+3.	Feedback items should dynamically reorganize based on selected sorting criteria.
+4.	The sorting functionality should be intuitive and user-friendly.
+
+# User Story 2: User Engagement Analytics
+As a teacher, I want to view analytics on user engagement, including the number of feedback submissions, voting patterns, popular topics, etc.
+
+Acceptance Criteria:
+
+1.	The system should generate and display analytics reports in the teacher’s interface.
+2.	It should be possible to filter analytics by date.
+3.	The analytics should be presented in visually informative charts or graphs.
+
+# User Story 3: User Reputation System
+As a student, I want to the system to recognize my positive contributions by assigning reputation points based on the quality and popularity of my feedback.
+
+Acceptance Criteria:
+
+1.	The system should assign reputation points to students based on upvotes received from another students for the feedback.
+2.	Users with higher reputation should be distinguished within the system.
+3.	Users should be able to view their own reputation points.
+
+# User Story 4: Feedback Search
+As a user, I want to search for specific topics or keywords within the feedback, so that I can quickly find relevant discussions.
+
+Acceptance Criteria:
+
+1.	The system should provide a search bar for users to enter keywords.
+2.	Search results should be displayed in real time as user type their queries.
+3.	The search results should be sorted based on relevance.
+
+# User Story 5: Reporting Inappropriate Content
+As a user, I want to be able to report feedback or comments that I find inappropriate or offensive.
+
+Acceptance Criteria:
+
+1.	The system should include “Report” button on each feedback item and comment.
+2.	Users should be able to provide a reason of reporting.
+3.	Reported content should be flagged for priority moderation.
+</p>
